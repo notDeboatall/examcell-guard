@@ -6,7 +6,7 @@ Source: team plan table. Numbers marked TBD/PROPOSED are placeholders. Do not tr
 - Method: TF-IDF (fit on past + draft questions) + cosine similarity. Local only.
 - Two different numbers exist. Do not mix them:
   - QUESTION_MATCH_THRESHOLD = 0.60 (PROPOSED; plan's Day 7 task uses 60%). A draft question is "repeated" if its best match in the past 3 years is >= this.
-  - PAPER_OVERLAP_LIMIT = 30..40% (from plan). Paper overlap % = repeated questions / total questions. TBD whether marks-weighted. Default: count-based, store both in report.
+  - PAPER_OVERLAP_LIMIT = 35% (approved default from 30..40% range). Paper overlap % = repeated questions / total questions. Count-based primary; marks-weighted optional helper.
 - Past papers: only the last 3 years. Evidence = matched year + q_no + score.
 - Preprocess: lowercase, strip q numbers and "[5]" markers, keep it simple. Do not add stemming/embeddings unless a test fails.
 - Known limit: paraphrased repeats can slip through TF-IDF. State this honestly, do not hide it.
@@ -32,7 +32,7 @@ Verb table (PROPOSED, based on revised Bloom's; keep lists in config, lowercase)
 | Evaluate | evaluate, justify, critique, assess, recommend |
 | Create | design, develop, construct, propose, formulate |
 - Match on the FIRST command verb in the question. If several levels match, take the first verb in the text. If none -> "ambiguous" -> Gemini.
-- BLOOM_LOW flag: share of marks in Remember (PROPOSED: Remember + Understand) above a limit. Limit = TBD (blueprint mentions "80% rote recall" as the problem to prevent). Put in config.
+- BLOOM_LOW flag: share of marks in Remember + Understand above 50% (approved placeholder in `audit/config.py`).
 - Gemini prompt rules: give one question, ask for JSON `{"level": "<one of 6>"}`, temperature low, reject any other value.
 
 ## 5. Rewrite (mine)
