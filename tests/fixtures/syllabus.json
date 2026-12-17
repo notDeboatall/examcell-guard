@@ -1,0 +1,62 @@
+{
+  "course": "Data Structures",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Stacks and Queues",
+      "weightage_pct": 20
+    },
+    {
+      "unit": 2,
+      "title": "Linked Lists and Applications",
+      "weightage_pct": 20
+    },
+    {
+      "unit": 3,
+      "title": "Trees and Binary Search Trees",
+      "weightage_pct": 20
+    },
+    {
+      "unit": 4,
+      "title": "Graphs and Graph Algorithms",
+      "weightage_pct": 20
+    },
+    {
+      "unit": 5,
+      "title": "Sorting, Searching and Hashing",
+      "weightage_pct": 20
+    }
+  ],
+  "cos": [
+    {
+      "co": "CO1",
+      "text": "Understand linear data structures and memory representation.",
+      "units": [
+        1,
+        2
+      ]
+    },
+    {
+      "co": "CO2",
+      "text": "Apply linked and tree structures to hierarchical problems.",
+      "units": [
+        2,
+        3
+      ]
+    },
+    {
+      "co": "CO3",
+      "text": "Analyze graph algorithms and traversal strategies.",
+      "units": [
+        4
+      ]
+    },
+    {
+      "co": "CO4",
+      "text": "Evaluate sorting, searching, and hashing techniques.",
+      "units": [
+        5
+      ]
+    }
+  ]
+}

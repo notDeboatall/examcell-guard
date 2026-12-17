@@ -1,0 +1,36 @@
+{
+  "course": "Data Structures",
+  "draft_file": "flawed_draft.pdf",
+  "past_files": [
+    "past_2024.pdf",
+    "past_2023.docx"
+  ],
+  "total_questions": 11,
+  "expected": {
+    "overlap_pct_target": 45.45,
+    "overlap_pct_tolerance": 5.0,
+    "repeat_count": 5,
+    "repeat_q_nos": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "9"
+    ],
+    "unit_gap_units": [
+      4
+    ],
+    "unit_4_coverage_pct": 0.0,
+    "mark_errors": 1,
+    "mark_sum_q_nos": [
+      "3"
+    ],
+    "mark_sum_expected": 10,
+    "mark_sum_actual": 5,
+    "bloom_low_triggered": true,
+    "rote_question_q_no": "1",
+    "rote_question_text": "Define a stack.",
+    "rote_question_bloom": "Remember",
+    "rote_rewrite_target_bloom": "Create"
+  }
+}
